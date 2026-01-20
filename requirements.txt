@@ -1,0 +1,6 @@
+flet
+Pillow
+moviepy
+pypandoc
+pypdf
+
